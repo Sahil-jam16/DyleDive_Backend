@@ -1,0 +1,10 @@
+uvicorn
+networkx
+firebase_admin
+slugify
+dotenv
+google.cloud
+google.oauth2 
+google.auth
+pprint
+networkx
